@@ -19,3 +19,5 @@ Program kalkulator sederhana berbasis Python yang menyediakan operasi aritmatika
 - Python
 - Git
 - GitHub
+# uas-sqa-2304030010
+Repositori UAS Kualitas Penjaminan Perangkat Lunak
